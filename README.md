@@ -36,7 +36,7 @@ Siamo sostenitori del controllo totale sul codice per garantire prestazioni d'ec
 Vuoi trasformare la tua presenza online o collaborare a un progetto?
 
 * **Instagram:** [@flow_digital.lab](https://instagram.com/flow_digital.lab)
-* **Email:** info@flowdigitallab.it *(In fase di sincronizzazione DNS ⚙️)*
+* **Email:** info@flowdigitallab.it 
 * **Sede:** Giovinazzo (BA) | Disponibili ovunque nel mondo.
 
 ---
