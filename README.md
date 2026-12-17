@@ -1,50 +1,47 @@
-# 🌊 Flow Digital Lab
+# FlowDigitalLab
 
-### **Sincronizziamo il tuo business con il futuro digitale.** 🚀
+### Siti web e gestionali su misura per attività locali
 
-Benvenuti nel laboratorio dove il codice incontra il design fluido. In **Flow Digital Lab**, non ci limitiamo a costruire siti web; progettiamo ecosistemi digitali progettati per scorrere senza attriti, convertire visitatori in clienti e dare un'anima moderna ad ogni progetto.
+FlowDigitalLab aiuta attività locali e professionisti a farsi trovare online e a lavorare con più ordine: un sito veloce e chiaro per i clienti, e strumenti semplici per gestire il lavoro di ogni giorno senza fogli sparsi.
 
----
-
-## 🛠️ Cosa facciamo
-* **Web Design & Development**: Creiamo interfacce in React e TypeScript, ottimizzate per la velocità e la pulizia estetica.
-* **Digital Branding**: Diamo coerenza e forza visiva alla tua identità online.
-* **Conversion Strategy**: Progettiamo per i risultati, eliminando ogni ostacolo tra l'utente e l'azione desiderata.
+Sede a Giovinazzo (BA), lavoro da remoto in tutta Italia.
 
 ---
 
-## 💻 Il Nostro Stack Tecnico
-Siamo sostenitori del controllo totale sul codice per garantire prestazioni d'eccellenza.
+## Servizi
+
+- **Siti web** — Landing page e siti vetrina professionali, veloci da telefono e pensati per trasformare le visite in chiamate e messaggi.
+- **E-commerce** — Negozi online semplici da gestire, per vendere senza complicazioni.
+- **Gestionali su misura** — Web app per clienti, prenotazioni, appuntamenti e magazzino, costruite sul modo di lavorare della tua attività.
+- **Branding** — Logo e identità visiva coerente su sito, social e materiali stampati.
+- **Strategia digitale** — Presenza online su Google, Instagram e TikTok, con contenuti pensati per portare clienti.
+
+---
+
+## Come lavoriamo
+
+1. **Ascolto** — Capisco cosa ti serve davvero, senza pacchetti preconfezionati.
+2. **Proposta chiara** — Preventivo gratuito e senza impegno, con tempi e costi definiti prima di iniziare.
+3. **Sviluppo** — Codice pulito e prestazioni curate, con aggiornamenti costanti.
+4. **Assistenza** — Manutenzione, licenze e supporto continuativo dopo la consegna.
+
+---
+
+## Stack tecnico
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-> **Philosophy**: No shortcuts. Usiamo CSS puro e architetture scalabili per mantenere il "Flow" leggero e veloce.
-
----
-
-## 📊 Status & Progetti
-- 🔭 **Attualmente:** Stiamo digitalizzando i migliori locali e professionisti in Puglia (e oltre).
-- 🌱 **In sviluppo:** Il nostro nuovo sito vetrina (React + TS + Custom CSS).
-- ⚡ **Focus 2026:** Portare la fluidità digitale nelle realtà che ancora usano processi statici.
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ---
 
-## 📫 Entra nel Flusso
-Vuoi trasformare la tua presenza online o collaborare a un progetto?
+## Contatti
 
-* **Instagram:** [@flow_digital.lab](https://instagram.com/flow_digital.lab)
-* **Email:** info@flowdigitallab.it 
-* **Sede:** Giovinazzo (BA) | Disponibili ovunque nel mondo.
+- **Sito web:** [flowdigitallab.it](https://www.flowdigitallab.it)
+- **Email:** info@flowdigitallab.it
+- **Instagram:** [@flow_digital.lab](https://www.instagram.com/flow_digital.lab)
+- **TikTok:** [@flowdigitallab](https://www.tiktok.com/@flowdigitallab)
+- **Sede:** Giovinazzo (BA) · da remoto in tutta Italia
 
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/[TUO_USERNAME]/[TUO_REPO]/main/logo.png" width="150" alt="Flow Digital Lab Logo">
-</p>
-
-<p align="center">
-  <i>"Don't just stay online. Flow."</i>
-</p>
+> Hai un'attività e online non ti trova nessuno? Scrivici: ne parliamo senza impegno.
